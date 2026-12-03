@@ -1,0 +1,1 @@
+export default {content:['./client/index.html','./client/src/**/*.{js,jsx}'],theme:{extend:{colors:{forest:'#123D2B',green:'#238B50',sage:'#E8F1E5',cream:'#FAF7EF',orange:'#F2A65A'},boxShadow:{soft:'0 12px 32px rgba(18,61,43,.08)'}}},plugins:[]};

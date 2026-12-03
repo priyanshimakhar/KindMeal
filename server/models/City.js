@@ -1,0 +1,1 @@
+import mongoose from 'mongoose'; const schema=new mongoose.Schema({name:{type:String,required:true},state:{type:String,required:true},pincodes:[String],active:{type:Boolean,default:true}},{timestamps:true}); schema.index({name:1,state:1},{unique:true}); export default mongoose.models.City||mongoose.model('City',schema);

@@ -1,0 +1,3 @@
+import mongoose from 'mongoose';
+const userSchema=new mongoose.Schema({name:{type:String,required:true,trim:true,maxlength:100},email:{type:String,required:true,unique:true,lowercase:true,trim:true},phone:{type:String,required:true,match:/^\+91[6-9]\d{9}$/},passwordHash:{type:String,required:true,select:false},role:{type:String,enum:['restaurant','ngo','volunteer'],required:true},organizationName:{type:String,trim:true},verified:{type:Boolean,default:false},address:{type:String,default:''},pincode:{type:String,match:/^\d{6}$/},city:{type:String,default:'Indore'},preferredLanguage:{type:String,enum:['en','hi'],default:'en'},avatarUrl:String},{timestamps:true});
+export default mongoose.models.User||mongoose.model('User',userSchema);

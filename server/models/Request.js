@@ -1,0 +1,3 @@
+import mongoose from 'mongoose';
+const schema=new mongoose.Schema({donation:{type:mongoose.Schema.Types.ObjectId,ref:'Donation',required:true,index:true},ngo:{type:mongoose.Schema.Types.ObjectId,ref:'User',required:true,index:true},quantity:{type:Number,required:true,min:0.1},message:{type:String,default:'',maxlength:500},status:{type:String,enum:['Requested','Approved','Rejected','Cancelled','Volunteer Assigned','Picked Up','Delivered','Completed'],default:'Requested',index:true},reviewedAt:Date},{timestamps:true}); schema.index({donation:1,ngo:1},{unique:true});
+export default mongoose.models.Request||mongoose.model('Request',schema);

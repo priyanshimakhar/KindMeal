@@ -1,0 +1,3 @@
+import mongoose from 'mongoose';
+const schema=new mongoose.Schema({request:{type:mongoose.Schema.Types.ObjectId,ref:'Request',required:true,unique:true},donation:{type:mongoose.Schema.Types.ObjectId,ref:'Donation',required:true},restaurant:{type:mongoose.Schema.Types.ObjectId,ref:'User',required:true},ngo:{type:mongoose.Schema.Types.ObjectId,ref:'User',required:true},volunteer:{type:mongoose.Schema.Types.ObjectId,ref:'User',default:null},status:{type:String,enum:['Available','Assigned','Picked Up','Delivered','Completed','Cancelled'],default:'Available',index:true},pickupProofUrl:String,deliveryProofUrl:String,pickedUpAt:Date,deliveredAt:Date,scheduledAt:Date},{timestamps:true});
+export default mongoose.models.Assignment||mongoose.model('Assignment',schema);

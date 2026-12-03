@@ -1,0 +1,1 @@
+import{HeartHandshake}from'lucide-react';import{Link}from'react-router-dom';export default function Brand({light=false}){return <Link to="/" className={`brand ${light?'brand-light':''}`}><span className="brand-mark"><HeartHandshake size={23}/></span><span>kind<span className="brand-meal">meal</span><small>Share a Meal. Spread Kindness.</small></span></Link>}
